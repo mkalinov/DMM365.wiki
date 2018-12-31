@@ -2,7 +2,7 @@
 
   DMM365 supports a few algorithms for Dynamics crm data migration and Portal 365 deployment. 
 
-  You nay find more details [here](https://crmfield.blogspot.com/2018/12/portals-365-adx-portals-how-to.html).
+  You may find more details [here](https://crmfield.blogspot.com/2018/12/portals-365-adx-portals-how-to.html).
 
   Please see the "README" page for pre-requisites.
 
