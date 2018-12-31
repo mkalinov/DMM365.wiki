@@ -1,3 +1,21 @@
-Welcome to the Data Migration Manager for Dynamics 365 (DMM365) wiki!
+# Welcome to the Data Migration Manager for Dynamics 365 (DMM365) wiki!
 
-   DMM365 supports a few algorithms for Dynamics crm data migration and Portal 365 deployment. 
+  DMM365 supports a few algorithms for Dynamics crm data migration and Portal 365 deployment. 
+
+  Please see the "README" page for pre-requisites.
+
+  Detailed instruction how to use the tool and its component are displayed right in the working panels.
+
+  There are two examples for most relevant scenarios:
+
+   [Portal deployment using duplication receipt](https://crmfield.blogspot.com/2018/11/portal-deployment-with-dmm365-recipe-of.html)
+
+   [Granular Portal deployment using Saved View filters receipt](https://crmfield.blogspot.com/2018/12/portals-365-deployment-with-dmm-365.html)
+
+
+***
+
+   Known issue:
+
+     Due to simultaneous utilization Windows Form and WPF, the form object may minimize its fonts spontaneously. Under 
+     investigation.
