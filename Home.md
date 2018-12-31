@@ -6,12 +6,15 @@
 
   Detailed instruction how to use the tool and its component are displayed right in the working panels.
 
-  There are two examples for most relevant scenarios:
+  There are two examples for most relevant scenarios of portal(portal parts) deployment and migration:
 
    [Portal deployment using duplication receipt](https://crmfield.blogspot.com/2018/11/portal-deployment-with-dmm365-recipe-of.html)
 
    [Granular Portal deployment using Saved View filters receipt](https://crmfield.blogspot.com/2018/12/portals-365-deployment-with-dmm-365.html)
 
+***
+
+   The tool works with any crm entity available in Configuration Manager package, not only portal related.
 
 ***
 
